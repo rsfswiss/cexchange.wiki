@@ -8,4 +8,9 @@ Delivers the exchange rates based on Euro, obtained from ECB:
 
 The rates are available only for the previous 90 **working** days (and the current day, from around 16:00 CET). Some other dates are not available, corresponding to the _TARGET closing days_, more information can be found at the link above.
  
+There are two versions of the API in this GitHub repository:
+
+* branch 1.0, see documentation at [https://github.com/rsfswiss/cexchange/wiki/Version-of-the-API-with-custom-backend](https://github.com/rsfswiss/cexchange/wiki/Version-of-the-API-with-custom-backend)
+* branch 2.0, see see documentation at [https://github.com/rsfswiss/cexchange/wiki/Version-of-the-API-with-custom-backend](https://github.com/rsfswiss/cexchange/wiki/Version-of-the-API-using-spring-data-rest-and-JPA)
+
 
