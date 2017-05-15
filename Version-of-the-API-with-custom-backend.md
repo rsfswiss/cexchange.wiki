@@ -1,4 +1,4 @@
-Usage
+## Usage
 The request for a exchange rate must be of the form:
 
 _**http://localhost:8080/eurocurrex/[CUR]/[Date]**_
