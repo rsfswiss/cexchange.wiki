@@ -61,8 +61,8 @@ The ECB data is only kept in a very simple in-memory mock backend. By implementi
 Every time the application starts it will connect to ECB to retrieve the exchange rates information. If this operation fails, the application will not start up (there should be information about the failure in the application logs).
 There is a configurable cron scheduler expression to determine how often the application should refresh the data from ECB. By default it will do so every working day at 16:05 CET, but frequency should be increased to cover for ECB outages in case this API is made productive in the future.
 
-There is hypermedia included in the Json responses, although this can always be improved, e.g. by adding a next and previous link to the exchange rate results.
- 
-A possible improvement would be to store the ECB information to any open-source, Json-based, in-memory, repository, and use spring-data-rest utilities to seamlessly generate the Json responses.
+There are hypermedia links included in the Json responses, although these can always be improved, e.g. by adding a next and previous link to the exchange rate results. 
+
+A possible improvement would be to store the ECB information using any open-source, Json-based, in-memory repository, and use spring-data-rest utilities to seamlessly generate the Json responses from the backend annotations.
 
 
