@@ -1,4 +1,4 @@
-# Rest API for euro currency exchange rates.
+# Rest API for euro currency exchange rates
 
 ## Overview
 
