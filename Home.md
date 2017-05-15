@@ -15,4 +15,4 @@ see documentation at [https://github.com/rsfswiss/cexchange/wiki/Version-of-the-
 * **JPA backend with spring-data-rest and hal support**:branch **2.0**, 
 see see documentation at [https://github.com/rsfswiss/cexchange/wiki/Version-of-the-API-with-custom-backend](https://github.com/rsfswiss/cexchange/wiki/Version-of-the-API-using-spring-data-rest-and-JPA)
 
-Master is currently the development branch, of the spring-data-rest with JPA version.
+Master is currently the development version of the spring-data-rest with JPA API.
