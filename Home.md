@@ -34,7 +34,7 @@ and obtain from there all available resources for that currency.
 
 You will need a local installation of Git, Java, Maven and Internet access. Download this repository to your local machine and execute:
 
-**mvn spring-boot:run **
+`mvn spring-boot:run`
 
 from the command line at root directory where you downloaded the sources.
 
