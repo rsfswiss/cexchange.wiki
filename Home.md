@@ -32,11 +32,11 @@ and obtain from there all available resources for that currency.
 
 ## Running the API locally 
 
-You will need a local installation of Git, Java, Maven and Internet access. Download this repository to your local machine and execute:
+You will need a local installation of Git, Java, Maven and Internet access. Download this repository to your local machine (e.g. git clone https://github.com/rsfswiss/cexchange.git) and execute:
 
 `mvn spring-boot:run`
 
-from the command line at root directory where you downloaded the sources.
+at the command line from the root 'exchange-sample-project' directory, where you downloaded the sources.
 
 This will start the application at localhost:8080/eurocurrex, but you can change these values at file 'application.properties' if needed.
 
@@ -64,5 +64,4 @@ There is a configurable cron scheduler expression to determine how often the app
 There are hypermedia links included in the Json responses, although these can always be improved, e.g. by adding a next and previous link to the exchange rate results. 
 
 A possible improvement would be to store the ECB information using any open-source, Json-based, in-memory repository, and use spring-data-rest utilities to seamlessly generate the Json responses from the backend annotations.
-
 
