@@ -23,7 +23,7 @@ and obtain from there all available resources for that currency.
 
 ## Running the API locally 
 
-You will need a local installation of Git, Java, Maven and Internet access. Download this repository to your local machine (e.g. `git clone https://github.com/rsfswiss/cexchange.git`) and execute:
+You will need a local installation of Git, Java, Maven and Internet access. Download this repository (branch 1.0) to your local machine (e.g. `git clone -b 1.0 https://github.com/rsfswiss/cexchange.git`) and execute:
 
 `mvn spring-boot:run`
 
