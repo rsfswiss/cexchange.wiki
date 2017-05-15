@@ -32,7 +32,7 @@ and obtain from there all available resources for that currency.
 
 ## Running the API locally 
 
-You will need a local installation of Git and Maven and Internet access. Download this repository to your local machine and execute:
+You will need a local installation of Git, Java, Maven and Internet access. Download this repository to your local machine and execute:
 
 **mvn spring-boot:run **
 
