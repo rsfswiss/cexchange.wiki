@@ -13,6 +13,6 @@ There are two versions of the API in this GitHub repository:
 * **Custom backend**: branch **1.0**, 
 see documentation at [https://github.com/rsfswiss/cexchange/wiki/Version-of-the-API-with-custom-backend](https://github.com/rsfswiss/cexchange/wiki/Version-of-the-API-with-custom-backend)
 * **JPA backend with spring-data-rest and hal support**:branch **2.0**, 
-see see documentation at [https://github.com/rsfswiss/cexchange/wiki/Version-of-the-API-with-custom-backend](https://github.com/rsfswiss/cexchange/wiki/Version-of-the-API-using-spring-data-rest-and-JPA)
+see see documentation at [https://github.com/rsfswiss/cexchange/wiki/Version-of-the-API-using-spring-data-rest-and-JPA](https://github.com/rsfswiss/cexchange/wiki/Version-of-the-API-using-spring-data-rest-and-JPA)
 
 Master is currently the development version of the spring-data-rest with JPA API.
