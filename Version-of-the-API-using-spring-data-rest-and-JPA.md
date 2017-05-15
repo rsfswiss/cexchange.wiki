@@ -20,6 +20,6 @@ The ECB data is only kept in a very simple in-memory mock backend. By implementi
 
 Every time the application starts it will connect to ECB to retrieve the exchange rates information. If this operation fails, the application will not start up (there should be information about the failure in the application logs). There is a configurable cron scheduler expression to determine how often the application should refresh the data from ECB. By default it will do so every working day at 16:05 CET, but frequency should be increased to cover for ECB outages in case this API is made productive in the future.
 
-Searching and browsing the API using the Json links in the responses (Spring built-in HAL specifications) has not been fully reviewed and may need adjustments.
+Searching and browsing the API using the Json links in the responses (Spring built-in HAL specifications) has not been fully reviewed and unit tested, so may need adjustments.
 
 Operations other than GET method should be secured before bringing to production.
