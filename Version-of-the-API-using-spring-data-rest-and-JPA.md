@@ -4,7 +4,9 @@ If you point browser to http://localhost:8080 a small utility tool is provided f
 
 ## Running the API locally 
 
-You will need a local installation of Git, Java, Maven and Internet access. Download this repository to your local machine (e.g. `git clone -b 2.0 https://github.com/rsfswiss/cexchange.git`) and execute:
+You will need a local installation of Git, Java, Maven and Internet access. Download this repository to your local machine (e.g. 
+`git clone -b 2.0 https://github.com/rsfswiss/cexchange.git`
+) and execute:
 
 `mvn spring-boot:run`
 
